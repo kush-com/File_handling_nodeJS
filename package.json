@@ -1,0 +1,25 @@
+{
+  "name": "file_handling_nodejs",
+  "version": "1.0.0",
+  "description": "This is a test npm init in the project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kush-com/File_handling_nodeJS.git"
+  },
+  "keywords": [
+    "No",
+    "keyword",
+    "now"
+  ],
+  "author": "Kushagra Katare",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kush-com/File_handling_nodeJS/issues"
+  },
+  "homepage": "https://github.com/kush-com/File_handling_nodeJS#readme"
+}

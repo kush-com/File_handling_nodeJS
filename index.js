@@ -28,3 +28,8 @@
 //         });
 //     });
 // });    
+
+const math = require('./math.js')
+const fs = require('fs')
+
+console.log("Addition:", math.add(4, 7))
